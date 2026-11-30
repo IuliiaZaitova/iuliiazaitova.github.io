@@ -11,11 +11,14 @@ title                    : "Iuliia Zaitova"
 title_separator          : "-"
 name                     : &name "Iuliia Zaitova / Юлия Заитова"
 name_pronunciation       : &pronunciation "_YOU-lee-yah zah-EE-tah-vah_"
-description              : &description "AI Research Engineer at Diabolocom. PhD candidate in Computational Linguistics at Saarland University, working on speech, NLP, and evaluation of generative models."
+description              : &description "Post-training and evaluation of multilingual speech and language models. PhD candidate in Computational Linguistics at Saarland University."
 # Canonical site URL. Asset, canonical, Open Graph, feed, and sitemap links
 # are built from this value. The custom domain is set in CNAME.
 url                      : "https://zaitova.com"
 baseurl                  : "" # the subpath of your site, e.g. "/blog"
+# GitHub Pages defaults this to jekyll-theme-primer, which publishes
+# /assets/css/style.css as a page. This site uses its own styles.
+theme                    : null
 repository               : "IuliiaZaitova/iuliiazaitova.github.io"
 teaser                   :  # filename of teaser fallback teaser image placed in /images/, .e.g. "500x300.png"
 breadcrumbs              : false # true, false (default)
@@ -92,7 +95,7 @@ analytics:
 author:
   name             : "Iuliia Zaitova / Юлия Заитова"
   avatar           : "profile.jpg"
-  bio              : "AI Research Engineer, speech and language models"
+  bio              : "AI Research Engineer — post-training and evaluation of multilingual speech and language models"
   email            : "iuliiazaitova@gmail.com"
   cv               : "/files/cv_iuliia_zaitova.pdf"
   x                : "https://x.com/YuliaZaitova"
