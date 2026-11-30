@@ -27,7 +27,7 @@ I am Iuliia (you-lee-yah) Zaitova, an AI Research Engineer and a PhD candidate i
 
 ## Work
 
-**AI Research Engineer (speech / TTS), [Diabolocom](https://www.diabolocom.com)**, June 2026–present.
+**AI Research Engineer (speech / TTS), [Diabolocom](https://www.diabolocom.com)**, June 2026–present. I benchmark open multilingual TTS systems for call-center synthesis, focusing on dialogue-turn consistency, voice cloning, and inference-time pronunciation correction for named entities. I am extending language coverage with supervised fine-tuning, followed by RL-based post-training.
 
 **Applied Scientist Intern, Amazon (Alexa TTS)**, July 2025–January 2026. Post-trained a production multilingual TTS model (SFT then RL) and designed the evaluation framework used to check behavioral change.
 
