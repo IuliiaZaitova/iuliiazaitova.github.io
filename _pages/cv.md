@@ -19,6 +19,9 @@ Post-training and evaluation of generative language and speech models (SFT, DPO,
 **AI Research Engineer (speech / TTS), [Diabolocom](https://www.diabolocom.com)**  
 June 2026–present
 
+- Benchmarked open multilingual TTS systems for call-center synthesis, focusing on dialogue-turn consistency, voice cloning, and inference-time pronunciation correction for named entities.
+- Extending language coverage via supervised fine-tuning, followed by RL-based post-training.
+
 **Applied Scientist Intern, Amazon (Alexa TTS)**  
 July 2025–January 2026
 
