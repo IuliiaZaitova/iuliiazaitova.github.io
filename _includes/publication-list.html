@@ -22,7 +22,10 @@
         {% if pub.codeurl %}
           <a href="{{ pub.codeurl }}"{% if pub.featured %} class="publication__code--featured"{% endif %}>Code{% if pub.featured and pub.codename %}: {{ pub.codename }}{% endif %}</a>
         {% endif %}
+        {% if pub.projecturl %}<a href="{{ pub.projecturl }}">Project</a>{% endif %}
+        {% if pub.arxivurl %}<a href="{{ pub.arxivurl }}">arXiv</a>{% endif %}
       </span>
+      {% if pub.takeaway %}<span class="publication__takeaway">{{ pub.takeaway }}</span>{% endif %}
     </li>
     {% endif %}
   {% endfor %}

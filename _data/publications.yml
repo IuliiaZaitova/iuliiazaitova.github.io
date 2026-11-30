@@ -15,6 +15,8 @@
   biburl: "https://aclanthology.org/2025.acl-long.1512.bib"
   codeurl: "https://github.com/IuliiaZaitova/idiom_s2t"
   codename: "idiom_s2t"
+  projecturl: "/projects/idiom-s2t/"
+  takeaway: "On German–English and Russian–English, speech-to-text systems drop on idiomatic data and often revert to literal translations, while text MT systems and large language models handle the same idioms better."
   featured: true
 
 - title: "Attention on Multiword Expressions: A Multilingual Study of BERT-based Models with Regard to Idiomaticity and Microsyntax"
@@ -31,6 +33,7 @@
   biburl: "https://aclanthology.org/2025.findings-naacl.228.bib"
   codeurl: "https://github.com/IuliiaZaitova/mwe-attention"
   codename: "mwe-attention"
+  takeaway: "Fine-tuning changes how BERT-based models attend to multiword expressions: semantic tasks spread attention to idioms more evenly across layers, and syntactic tasks increase attention to microsyntactic units in the lower layers."
   featured: true
 
 - title: "The Effect of Word Predictability on Spoken Cross-Language Intelligibility"
@@ -41,6 +44,7 @@
   venue: "Interspeech 2025"
   year: 2025
   paperurl: "https://www.isca-archive.org/interspeech_2025/xue25b_interspeech.html"
+  biburl: "/files/bib/xue25b_interspeech.bib"
 
 - title: "Predictability of Microsyntactic Units across Slavic Languages: A translation-based Study"
   authors:
@@ -122,5 +126,6 @@
     - Dietrich Klakow
   venue: "Interspeech 2021"
   year: 2021
-  paperurl: "https://arxiv.org/abs/2106.08686"
-  paper_label: "arXiv"
+  paperurl: "https://www.isca-archive.org/interspeech_2021/abdullah21_interspeech.html"
+  pdfurl: "https://www.isca-archive.org/interspeech_2021/abdullah21_interspeech.pdf"
+  arxivurl: "https://arxiv.org/abs/2106.08686"
