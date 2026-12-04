@@ -13,6 +13,8 @@ sitemap: false
 
 @import "vendor/breakpoint/breakpoint"; // media query mixins
 @import "variables";
+@import "tokens";
+@import "fonts";
 @import "mixins";
 @import "vendor/susy/susy";
 

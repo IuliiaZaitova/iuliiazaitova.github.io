@@ -53,8 +53,15 @@ $(document).ready(function(){
   // Follow menu drop down
 
   $(".author__urls-wrapper button").on("click", function() {
-    $(".author__urls").fadeToggle("fast", function() {});
-    $(".author__urls-wrapper button").toggleClass("open");
+    var reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    var $urls = $(".author__urls");
+    if (reduceMotion) {
+      $urls.toggle();
+    } else {
+      $urls.fadeToggle(150);
+    }
+    var expanded = $urls.is(":visible");
+    $(this).toggleClass("open").attr("aria-expanded", expanded ? "true" : "false");
   });
 
   // init smooth scroll
