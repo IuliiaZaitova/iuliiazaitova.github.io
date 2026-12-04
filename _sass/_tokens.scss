@@ -1,0 +1,45 @@
+/* Editorial research site: cool paper, one blue accent, serif display, sans text.
+   Light appearance only. */
+
+:root {
+  --font-display: "Source Serif 4", "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, serif;
+  --font-sans: "IBM Plex Sans", "Noto Sans", "Segoe UI", Roboto, sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, "SFMono-Regular", Menlo, Consolas, monospace;
+
+  --color-paper: #F5F7F9;
+  --color-paper-2: #FFFFFF;
+  --color-ink: #1B2430;
+  --color-ink-muted: #4A5562;
+  --color-rule: #D5DBE2;
+  --color-accent: #0E5484;
+  --color-accent-hover: #0A3F64;
+  --color-accent-visited: #486888;
+  --color-focus: #0E5484;
+  --color-selection: #D5E3F0;
+  --color-image-edge: rgba(0, 0, 0, 0.12);
+
+  --measure: 40rem;
+  --layout-gap: 2rem;
+  --sidebar: 10.5rem;
+  --portrait: 7.75rem;
+
+  --font-size-body: 1.125rem;
+  --font-size-display: 2.5rem;
+  --font-size-h1: 2rem;
+  --font-size-h2: 1.4rem;
+  --font-size-h3: 1.2rem;
+  --font-size-meta: 0.875rem;
+
+  --line-display: 1.15;
+  --line-heading: 1.25;
+  --line-body: 1.6;
+  --line-meta: 1.45;
+
+  --section-space: 2.75rem;
+  --heading-space: 0.85rem;
+
+  color-scheme: light;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  font-synthesis: none;
+}
