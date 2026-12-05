@@ -4,6 +4,7 @@ title: "Iuliia Zaitova"
 excerpt: "AI Research Engineer working on post-training and evaluation of multilingual speech and language models. PhD candidate in Computational Linguistics at Saarland University."
 seo_title: "Iuliia Zaitova, Speech, NLP, and AI Research"
 author_profile: true
+layout: accordion
 redirect_from:
   - /about/
   - /about.html
