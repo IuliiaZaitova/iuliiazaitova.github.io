@@ -36,6 +36,11 @@ I am Iuliia (you-lee-yah) Zaitova, an AI Research Engineer and a PhD candidate i
 
 <div class="work-cards">
   <article class="work-card">
+    <h3>Did it get the idiom? Meaning-aware GRPO for German to English translation</h3>
+    <p>Meaning-aware GRPO for idiom translation (Qwen3-4B, custom Halo environment, rule + LLM-judge reward): idiom meaning accuracy 66% → 74% on held-out idioms; public models, data and eval.</p>
+    <p><a href="https://huggingface.co/spaces/izaitova/halo-idiom-rl">Demo</a> <a href="https://huggingface.co/izaitova/Qwen3-4B-Instruct-2507-idiom-grpo">GRPO</a> <a href="https://huggingface.co/izaitova/Qwen3-4B-Instruct-2507-idiom-sft">SFT</a> <a href="https://huggingface.co/datasets/izaitova/halo-idiom-de-en">Dataset</a> <a href="https://github.com/IuliiaZaitova/halo/tree/work/idiom_rl_project">Code</a></p>
+  </article>
+  <article class="work-card">
     <h3><a href="/projects/idiom-s2t/">Idiom speech translation — evaluating ST systems on non-compositional language (ACL 2025)</a></h3>
     <p>Speech-to-text systems drop sharply on idioms and often fall back to literal translations, even when text MT and LLMs do not.</p>
     <p><a href="/projects/idiom-s2t/">Project</a> <a href="https://aclanthology.org/2025.acl-long.1512/">Paper</a> <a href="https://github.com/IuliiaZaitova/idiom_s2t">Code</a></p>
